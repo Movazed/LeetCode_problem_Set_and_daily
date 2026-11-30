@@ -56,6 +56,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1352-product-of-the-last-k-numbers) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1357-apply-discount-every-n-orders](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1390-four-divisors](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1390-four-divisors) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -238,6 +239,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [0874-walking-robot-simulation](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0874-walking-robot-simulation) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1331-rank-transform-of-an-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1590-make-sum-divisible-by-p](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1590-make-sum-divisible-by-p) |
@@ -489,6 +491,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [0460-lfu-cache](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0460-lfu-cache) |
 | [0715-range-module](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0715-range-module) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1622-fancy-sequence) |
 | [2069-walking-robot-simulation-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2069-walking-robot-simulation-ii) |
 ## Doubly-Linked List
