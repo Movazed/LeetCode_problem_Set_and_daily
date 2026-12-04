@@ -173,6 +173,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -216,6 +217,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3713-longest-balanced-substring-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3713-longest-balanced-substring-i) |
 | [3714-longest-balanced-substring-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3714-longest-balanced-substring-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
 | ------- |
