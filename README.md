@@ -119,6 +119,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3721-longest-balanced-subarray-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3721-longest-balanced-subarray-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3742-maximum-path-score-in-a-grid) |
@@ -160,6 +161,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 | [3625-count-number-of-trapezoids-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3625-count-number-of-trapezoids-ii) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3783-mirror-distance-of-an-integer) |
@@ -437,6 +439,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3536-maximum-product-of-two-digits](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3536-maximum-product-of-two-digits) |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3567-minimum-absolute-difference-in-sliding-submatrix) |
 | [3606-coupon-code-validator](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3606-coupon-code-validator) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
@@ -582,6 +585,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3074-apple-redistribution-into-boxes](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3074-apple-redistribution-into-boxes) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3474-lexicographically-smallest-generated-string) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Memoization
