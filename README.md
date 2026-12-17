@@ -127,6 +127,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
@@ -484,6 +485,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3499-maximize-active-section-with-trade-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3548-equal-sum-grid-partition-ii) |
 | [3713-longest-balanced-substring-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3713-longest-balanced-substring-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Brainteaser
 |  |
 | ------- |
