@@ -80,6 +80,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [2054-two-best-non-overlapping-events](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2054-two-best-non-overlapping-events) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2104-sum-of-subarray-ranges) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2256-minimum-average-difference](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2301-match-substring-after-replacement) |
@@ -321,6 +322,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [2104-sum-of-subarray-ranges](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2104-sum-of-subarray-ranges) |
 | [2211-count-collisions-on-a-road](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2211-count-collisions-on-a-road) |
 ## Simulation
 |  |
@@ -644,6 +646,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [0321-create-maximum-number](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0321-create-maximum-number) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2104-sum-of-subarray-ranges) |
 ## Database
 |  |
 | ------- |
