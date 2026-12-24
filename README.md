@@ -140,6 +140,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [0048-rotate-image](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0066-plus-one) |
 | [0282-expression-add-operators](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0319-bulb-switcher) |
 | [0335-self-crossing](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0335-self-crossing) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0391-perfect-rectangle](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0391-perfect-rectangle) |
@@ -502,6 +503,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0319-bulb-switcher) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 ## Combinatorics
 |  |
