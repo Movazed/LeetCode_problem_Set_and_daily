@@ -147,6 +147,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [0458-poor-pigs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0458-poor-pigs) |
 | [0483-smallest-good-base](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0483-smallest-good-base) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0840-magic-squares-in-grid](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0840-magic-squares-in-grid) |
 | [1201-ugly-number-iii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1201-ugly-number-iii) |
@@ -412,6 +413,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0672-bulb-switcher-ii) |
 | [0691-stickers-to-spell-word](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0691-stickers-to-spell-word) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -555,6 +557,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [0472-concatenated-words](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0472-concatenated-words) |
 | [0514-freedom-trail](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0514-freedom-trail) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0672-bulb-switcher-ii) |
 | [0685-redundant-connection-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0685-redundant-connection-ii) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1202-smallest-string-with-swaps) |
@@ -574,6 +577,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [0488-zuma-game](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0488-zuma-game) |
 | [0514-freedom-trail](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0514-freedom-trail) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0672-bulb-switcher-ii) |
 | [0685-redundant-connection-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0685-redundant-connection-ii) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1202-smallest-string-with-swaps) |
