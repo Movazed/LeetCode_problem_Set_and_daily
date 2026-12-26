@@ -129,6 +129,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3742-maximum-path-score-in-a-grid) |
+| [3842-toggle-light-bulbs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -287,6 +288,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3721-longest-balanced-subarray-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3721-longest-balanced-subarray-ii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3842-toggle-light-bulbs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -346,6 +348,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3379-transformed-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3379-transformed-array) |
 | [3433-count-mentions-per-user](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3433-count-mentions-per-user) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3842-toggle-light-bulbs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Dynamic Programming
 |  |
@@ -462,6 +465,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3567-minimum-absolute-difference-in-sliding-submatrix) |
 | [3606-coupon-code-validator](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3606-coupon-code-validator) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
