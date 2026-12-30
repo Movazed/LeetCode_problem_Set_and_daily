@@ -77,6 +77,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [1975-maximum-matrix-sum](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1975-maximum-matrix-sum) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1992-find-all-groups-of-farmland](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2054-two-best-non-overlapping-events](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2054-two-best-non-overlapping-events) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2097-valid-arrangement-of-pairs) |
@@ -221,6 +222,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
@@ -272,6 +274,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1590-make-sum-divisible-by-p](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1590-make-sum-divisible-by-p) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2402-meeting-rooms-iii) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
@@ -528,6 +531,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | ------- |
 | [0299-bulls-and-cows](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0299-bulls-and-cows) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3312-sorted-gcd-pair-queries) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3713-longest-balanced-substring-i](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/3713-longest-balanced-substring-i) |
