@@ -783,6 +783,7 @@ In this repository I post daily solutions from LeetCode and try to maitain my da
 | ------- |
 | [0685-redundant-connection-ii](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/0685-redundant-connection-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/Movazed/LeetCode_problem_Set_and_daily/tree/master/2685-count-the-number-of-complete-components) |
